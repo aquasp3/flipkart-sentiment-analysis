@@ -49,4 +49,5 @@ if st.button("Check Sentiment"):
             st.error("This is a Negative Review")
 
 st.markdown("---")
-st.write("This application uses Machine Learning and NLP for sentiment analysis.")
+
+
